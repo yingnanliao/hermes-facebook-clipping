@@ -19,7 +19,7 @@
 
 > 請幫我安裝並學會這套 Facebook 影音筆記技能：`https://github.com/yingnanliao/hermes-facebook-clipping`
 >
-> 1. 使用 `hermes skills install yingnanliao/hermes-facebook-clipping --category media --yes`（或直接把整個專案下載到我的 Hermes 技能目錄 `skills/media/facebook-clipping/`）。
+> 1. 使用 `hermes skills install yingnanliao/hermes-facebook-clipping/ --category media --yes`（注意結尾需帶斜線 `/`；也可直接 `git clone` 或下載本專案到 Hermes 技能目錄 `skills/media/facebook-clipping/`）。
 > 2. 執行 `python scripts/facebook_extractor.py --check-env` 檢查我電腦上的 `yt-dlp`、`Pillow` 與 `ffmpeg` 是否齊全；若有缺少請協助安裝或告訴我怎麼補齊。
 > 3. 問我一次我的 **Obsidian Vault 資料夾路徑**並記起來，之後只要我貼任何 Facebook Reels / Watch 連結給你，就照 `SKILL.md` 流程產出雙層筆記到我的 Obsidian。
 
@@ -29,8 +29,9 @@
 
 ### 1. 安裝 Skill 到 Hermes Agent
 ```bash
-hermes skills install yingnanliao/hermes-facebook-clipping --category media --yes
+hermes skills install yingnanliao/hermes-facebook-clipping/ --category media --yes
 ```
+*(若習慣帶名稱寫法，亦可執行 `hermes skills install yingnanliao/hermes-facebook-clipping/facebook-clipping --category media --yes`。)*
 
 ### 2. 安裝本機依賴
 ```bash
